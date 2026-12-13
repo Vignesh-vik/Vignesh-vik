@@ -1,46 +1,118 @@
+&#x20;\<p align="center">
+&#x20; \<img src="assets/profile-banner.png" width="100%" alt="VIGNESH.EXE - Pixel Art Banner" />
+\</p>
 
+\<h3 align="center">
+&#x20; STUDENT · DEVELOPER · BUILDER
+\</h3>
 
+\<p align="center">
+&#x20; A CSBS undergraduate who enjoys building software, exploring new technologies, and turning random ideas into working products.
+\</p>
 
-Heya👋.Vignesh Here!!
-=========================================================================================================================
+\<p align="center">
+&#x20; \<b>The interests are random. The ambition isn't.\</b>
+\</p>
 
-Web Developer
--------------
+\<p align="center">
+&#x20; 📍 Chennai, India \&nbsp;·\&nbsp; 🎓 BE Computer Science and Business Systems (2023–2027)
+&#x20; \<br/>
+&#x20; 🤝 Open to collaborating on interesting projects.
+\</p>
 
-Sup', Im just a student who got amused by the technology, I aint a Nerd tho :)))
+---
 
-* 🌍  I'm based in Chennai
-* 🧠  I'm learning next.js and DSA
-* 🤝  I'm open to collaborating on Web Applications
-* ⚡  Im Just 18 btw(not anymore)
+## `01 // TECH STACK`
 
-<a href="https://www.github.com/Vignesh-vik" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Vignesh-vik?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a
+**Languages**
 
-### Skills
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,c](https://skillicons.dev/icons?i=js,ts,python,java,c)" />
+\</p>
 
+**Frontend**
 
-<p align="left" style="letter-spacing:2px">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css)" />
+\</p>
 
+**Backend & Databases**
 
-### Socials
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mongodb,mysql)" />
+\</p>
 
-<p align="left"> <a href="https://www.github.com/Vignesh-vik" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/vignesh-s-a67261284/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+**Tools & Cloud**
 
-### Badges
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,linux,firebase,aws,azure](https://skillicons.dev/icons?i=docker,git,linux,firebase,aws,azure)" />
+\</p>
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/Vignesh-vik"><img src="https://github-readme-stats.vercel.app/api?username=Vignesh-vik&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Vignesh-vik's GitHub stats" /></a>
+## `02 // FEATURED PROJECTS`
 
-<a href="http://www.github.com/Vignesh-vik"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Vignesh-vik&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+\<table> \<tr> \<td width="50%" valign="top">
 
-<a href="http://www.github.com/Vignesh-vik"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Vignesh-vik&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+### ◈ AI-Powered SDLC Platform
 
-<a href="https://github.com/Vignesh-vik" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-vik&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+An AI-assisted platform that analyzes SRS documents, identifies ambiguities and missing requirements, and streamlines the transition from requirements to development tasks.
 
-<b>Top Repositories</b>
+**Stack**
 
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+`Next.js` `Node.js` `Express` `MongoDB` `Gemini`
+
+\<sub>🔒 Source code is currently private.\</sub>
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ C&B Performance
+
+A performance management platform that automates employee assessments, KPI-based scoring, variable pay calculations, and management reporting.
+
+**Stack**
+
+`Next.js` `Google Sheets` `Vercel`
+
+[↗ View Repository](https://github.com/candbindia/Cb-performance)
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## `03 // CURRENTLY BUILDING`
+
+### ◈ EdLenAR — Augmented Reality Learning
+
+Working on interactive AR learning experiences by transforming educational content into immersive 3D models, alongside enterprise solutions for industrial applications.
+
+**Focus:** Augmented Reality · 3D Visualization · Educational Technology
+
+\<sub>Professional project · Source code is not publicly available.\</sub>
+
+---
+
+## `04 // FIND ME ELSEWHERE`
+
+\<p>   \<a href="[https://github.com/Vignesh-vik](https://github.com/Vignesh-vik)">     \<img src="[https://img.shields.io/badge/GitHub-Vignesh--vik-3D302B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Vignesh--vik-3D302B?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/vignesh-s-a67261284/](https://www.linkedin.com/in/vignesh-s-a67261284/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-9A4F25?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-9A4F25?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://leetcode.com/u/sphinx03/](https://leetcode.com/u/sphinx03/)">     \<img src="[https://img.shields.io/badge/LeetCode-sphinx03-BB6B36?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-sphinx03-BB6B36?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+## `05 // PLAYER STATS`
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Vignesh-vik&show_icons=true&hide_border=true&bg_color=FFF8ED&title_color=8B4513&text_color=3D302B&icon_color=BB6B36](https://github-readme-stats.vercel.app/api?username=Vignesh-vik\&show_icons=true\&hide_border=true\&bg_color=FFF8ED\&title_color=8B4513\&text_color=3D302B\&icon_color=BB6B36)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-vik&layout=compact&hide_border=true&bg_color=FFF8ED&title_color=8B4513&text_color=3D302B](https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-vik\&layout=compact\&hide_border=true\&bg_color=FFF8ED\&title_color=8B4513\&text_color=3D302B)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Vignesh-vik&hide_border=true&background=FFF8ED&ring=BB6B36&fire=BB6B36&currStreakLabel=8B4513&sideLabels=8B4513&currStreakNum=3D302B&sideNums=3D302B&dates=8B8178](https://streak-stats.demolab.com?user=Vignesh-vik\&hide_border=true\&background=FFF8ED\&ring=BB6B36\&fire=BB6B36\&currStreakLabel=8B4513\&sideLabels=8B4513\&currStreakNum=3D302B\&sideNums=3D302B\&dates=8B8178)" /> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>QUEST STATUS: IN PROGRESS\</b>
+&#x20; \<br/>
+&#x20; \<code>> NEXT OBJECTIVE: BUILD SOMETHING INTERESTING\_\</code>
+&#x20; \<br/>\<br/>
+&#x20; \<i>The interests are random. The ambition isn't.\</i>
+\</p>
