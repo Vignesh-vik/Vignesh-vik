@@ -7,7 +7,7 @@
 
 A CSBS undergraduate who enjoys building software, exploring new technologies, and turning random ideas into working products.
 
-> **The interests are random. The ambition isn't.**
+
 
 📍 Chennai, India · 🎓 BE Computer Science and Business Systems (2023–2027)  
 🤝 Open to collaborating on interesting projects.
@@ -102,8 +102,4 @@ Working on interactive AR learning experiences by transforming educational conte
 
 ---
 
-> `QUEST STATUS: IN PROGRESS`
->
-> `> NEXT OBJECTIVE: BUILD SOMETHING INTERESTING_`
->
-> **The interests are random. The ambition isn't.**
+> **I believe in "fuck around and find out".**
